@@ -1,5 +1,6 @@
-# -Hi-I-m-Emon
-SQA Engineer | Manual &amp; Automation Testing🎯 Dhaka, Bangladesh | 📧 mde09096@gmail.com 📞 WhatsApp:01636012515
+
+SQA Engineer | Manual &amp; Automation Testing 📧 mde09096@gmail.com 📞 WhatsApp:01636012515 🎯Dhaka, Bangladesh 
+
 ## 🛠 Core Skills
 
 ![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python&logoColor=white)
